@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="27.366" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-19T23:02:37.676871100Z">
+<testcase classname="Flujo de login en AutomationExercise" name="Login exitoso" time="11.644">
+<system-out><![CDATA[
+Dado que abro el sitio......................................................passed
+Dado que tengo un usuario registrado........................................passed
+Cuando voy a la pagina de login.............................................passed
+Y inicio sesion con las credenciales del usuario registrado.................passed
+Entonces deberia ver indicador de sesion iniciada...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de login en AutomationExercise" name="Login con credenciales invalidas" time="3.845">
+<system-out><![CDATA[
+Dado que abro el sitio......................................................passed
+Cuando voy a la pagina de login.............................................passed
+Y inicio sesion con email "wrong@example.com" y password "wrongpass"........passed
+Entonces deberia ver un error de autenticacion..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de login en AutomationExercise" name="Login con campos vacios" time="3.713">
+<system-out><![CDATA[
+Dado que abro el sitio......................................................passed
+Cuando voy a la pagina de login.............................................passed
+Y inicio sesion con email "" y password ""..................................passed
+Entonces deberia ver un error de autenticacion..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Flujo de registro en AutomationExercise" name="Registro exitoso de usuario" time="8.032">
+<system-out><![CDATA[
+Dado que abro el sitio......................................................passed
+Cuando voy a la pagina de registro..........................................passed
+Y registro un nuevo usuario.................................................passed
+Entonces deberia ver confirmacion de cuenta creada..........................passed
+]]></system-out>
+</testcase>
+</testsuite>
